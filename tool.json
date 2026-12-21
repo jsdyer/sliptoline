@@ -1,16 +1,34 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "sliptoline",
+  "title": "Slip to Line",
+  "description": "Find the 2025 Canadian tax return line for a slip box or look up which boxes feed a line.",
+  "category": "money",
+  "tags": [
+    "CRA",
+    "tax return",
+    "income tax",
+    "tax slips",
+    "2025",
+    "T4",
+    "T4A",
+    "T4E",
+    "T4FHSA",
+    "T3",
+    "T5",
+    "T4RSP",
+    "T4RIF",
+    "CPP",
+    "OAS",
+    "box 22",
+    "line 43700"
+  ],
+  "icon": "wallet",
+  "url": "/sliptoline/",
+  "source": "https://github.com/jsdyer/sliptoline",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "2025 Canadian federal T1 return and selected Canada Revenue Agency slip instructions. No amounts or uploads."
   }
 }

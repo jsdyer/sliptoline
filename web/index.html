@@ -1,40 +1,93 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="clay">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#262552">
+  <meta name="referrer" content="no-referrer">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
+  <title>2025 Canadian tax slip box and return line lookup · CoolCode</title>
+  <link rel="icon" type="image/svg+xml" href="{{ASSET_PREFIX}}mark.svg">
+  <link rel="stylesheet" href="{{ASSET_PREFIX}}style.css">
+  <script type="module" src="{{ASSET_PREFIX}}app.mjs"></script>
   {{VISIT_COUNTER}}
 </head>
-<body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
+<body data-tool-id="{{TOOL_ID}}" data-root="{{ASSET_PREFIX}}">
+<a href="#main" class="skip">Skip to lookup</a>
+<header>
+  <div class="wrap">
+    <nav class="top"><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{ASSET_PREFIX}}slips/">Browse by slip →</a></nav>
+    <div class="hero">
+      <div class="lead">
+        <div class="stamp">Canadian federal return &nbsp; / &nbsp; <!-- year --></div>
+        <h1>{{TITLE}}</h1>
+        <p class="intro">{{DESCRIPTION}}</p>
+        {{COMMITMENTS}}
       </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
+      <div class="drawing" aria-hidden="true"></div>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <div id="app" hidden>
+    <div class="tools">
+      <label for="form">Slip<select id="form"></select></label>
+      <div class="lookup">
+        <label for="q">Search all slips by box, line or topic</label>
+        <div class="search"><span aria-hidden="true"></span><input id="q" type="search" maxlength="45" placeholder="Try T4 22, 43700 or dividends" spellcheck="false" autocomplete="off" autocapitalize="off"></div>
+      </div>
+      <label for="year">Tax year<select id="year"></select></label>
+    </div>
+    <div class="after"><div id="examples" aria-label="Examples"></div><span>No amounts, names or SINs needed.</span></div>
+    <div id="status" role="status" class="sr"></div>
+    <section id="unsupported" hidden><h2>Year outside this guide</h2><p id="year-note"></p><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html">Open CRA tax packages by year ↗</a></section>
+    <section id="matches" hidden aria-labelledby="match-title">
+      <div class="bar"><h2 id="match-title" tabindex="-1"></h2><button id="dismiss">Close search</button></div>
+      <p id="match-note"></p>
+      <div id="hits"></div>
     </section>
+    <div id="desk">
+      <section aria-labelledby="sheet-label" class="holder">
+        <div class="bar"><h2 id="sheet-label" tabindex="-1">Pick a box</h2><a id="permalink"></a></div>
+        <div class="paper">
+          <div class="sliphead"><div><strong id="name"></strong><span id="subject"></span></div><div class="edition"><span>Sample</span><!-- year --></div></div>
+          <div id="boxes"></div>
+          <small>Illustration only · Selected boxes in a simplified layout</small>
+        </div>
+      </section>
+      <section id="answer" aria-labelledby="answer-title">
+        <div class="bar"><h2 id="answer-title" tabindex="-1">Where it goes</h2><button id="pick">Pick a box ↓</button><button id="back" hidden>← Results</button></div>
+        <article class="result">
+          <div class="route"><span id="key"></span><span id="kind"></span></div>
+          <h3 id="box-title"></h3>
+          <div id="destinations"></div>
+          <p id="step"></p>
+          <div id="refs"></div>
+          <div class="acts"><button id="save">Add to checklist</button><button id="copy">Copy box link</button></div>
+          <small id="notice" role="status"></small>
+        </article>
+      </section>
+    </div>
+    <section id="list" hidden>
+      <div class="bar"><h2>My box checklist</h2><div class="acts"><button id="print">Print</button><button id="clear">Clear list</button></div></div>
+      <p id="memory">Kept in this tab until you reload or leave. Printed copies contain only the selected references.</p>
+      <ul id="items"></ul>
+      <p class="print-only">Independent Canadian federal reference · <!-- year -->. Confirm each entry against the CRA instructions and your circumstances.</p>
+    </section>
+    <div id="handoff"></div>
+  </div>
+  <div id="offline"><!-- worked --></div>
+  <!-- line guide -->
+  <section class="shelf">
+    <div class="bar"><h2>Keep the right slip in view</h2><a href="{{ASSET_PREFIX}}slips/">Full directory</a></div>
+    <div class="shelf-links"><!-- shelf --></div>
     <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+  </section>
+  <section class="notes">
+    <h2>About these directions</h2>
+    <p><!-- coverage -->. This independent guide covers selected boxes for individuals. Some figures feed a worksheet or schedule before they reach the return. Confirm exceptions, residence and eligibility with the CRA. Follow provincial instructions for a separate Quebec return.</p>
+    <p>Use the <a href="{{ASSET_PREFIX}}slips/">box directory</a> for source dates and links. This lookup runs on your device with no uploads or saved searches. The optional copy button shares a public box reference only. Opening another page sends its address to that site.</p>
+  </section>
+</main>
+<footer class="wrap"><a href="{{SOURCE_URL}}">Source code</a> {{ISSUE_LINK}} <span>By Jeffrey Dyer</span></footer>
+</body></html>

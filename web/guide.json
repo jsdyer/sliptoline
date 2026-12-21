@@ -1,0 +1,1594 @@
+{
+  "year": 2025,
+  "reviewed": "2026-12-21",
+  "t1": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-r/5000-r-25e.pdf",
+  "sources": {
+    "11500": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11500-other-pensions-superannuation.html",
+      "date": "2026-01-20",
+      "label": "Pension reporting"
+    },
+    "11900": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits.html",
+      "date": "2026-01-20",
+      "label": "EI benefits"
+    },
+    "11905": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits/line-11905-employment-insurance-maternity-and-parental-benefits-and-provincial-parental-insurance-plan-maternity-and-paternity-benefits.html",
+      "date": "2026-01-20",
+      "label": "Maternity and parental benefits"
+    },
+    "12000": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html",
+      "date": "2026-06-12",
+      "label": "Taxable Canadian dividends"
+    },
+    "12905": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12905.html",
+      "date": "2026-01-20",
+      "label": "Taxable FHSA withdrawals"
+    },
+    "12906": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12906.html",
+      "date": "2026-01-20",
+      "label": "Other FHSA income"
+    },
+    "43700": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-43700-total-income-tax-deducted.html",
+      "date": "2026-01-20",
+      "label": "Income tax deducted"
+    },
+    "t4": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "date": "2026-02-02",
+      "label": "T4 instructions"
+    },
+    "t4a": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-slip.html",
+      "date": "2026-01-30",
+      "label": "T4A instructions"
+    },
+    "t5": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t5-slips/t5-statement-investment-income-slip-information-individuals.html",
+      "date": "2026-12-02",
+      "label": "T5 instructions"
+    },
+    "t4fhsa": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/reporting-fhsa-activities-income-benefit-return.html",
+      "date": "2026-02-05",
+      "label": "Reporting FHSA activity"
+    },
+    "t4aoas": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-oas-statement-old-security.html",
+      "date": "2026-02-09",
+      "label": "T4A(OAS) instructions"
+    },
+    "t4ap": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "date": "2026-08-25",
+      "label": "T4A(P) instructions"
+    },
+    "t4e": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
+      "date": "2021-02-22",
+      "label": "T4E instructions"
+    },
+    "t4rif": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4rif-statement-income-a-registered-retirement-income-fund-slip-information-individuals.html",
+      "date": "2026-01-07",
+      "label": "T4RIF instructions"
+    },
+    "t4rsp": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/t4rsp-slip-summary/t4rsp-statement-rrsp-income.html",
+      "date": "2026-01-07",
+      "label": "T4RSP instructions"
+    },
+    "t3": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t3-statement-trust-income-allocations-designations-slip-information-individuals.html",
+      "date": "2021-01-18",
+      "label": "T3 instructions"
+    },
+    "guide": {
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html",
+      "date": "2026-01-20",
+      "label": "2025 federal guide"
+    }
+  },
+  "lines": {
+    "10100": {
+      "label": "Employment income",
+      "page": 3
+    },
+    "10120": {
+      "label": "Employment commissions",
+      "page": 3
+    },
+    "10400": {
+      "label": "Other employment income",
+      "page": 3
+    },
+    "11300": {
+      "label": "OAS pension",
+      "page": 3
+    },
+    "11400": {
+      "label": "CPP or QPP benefits",
+      "page": 3
+    },
+    "11410": {
+      "label": "Disability benefits included in CPP or QPP",
+      "page": 3
+    },
+    "11500": {
+      "label": "Other pensions",
+      "page": 3
+    },
+    "11900": {
+      "label": "Employment Insurance benefits",
+      "page": 3
+    },
+    "11905": {
+      "label": "Maternity and parental benefits",
+      "page": 3
+    },
+    "12000": {
+      "label": "Taxable Canadian dividends",
+      "page": 3
+    },
+    "12010": {
+      "label": "Other-than-eligible dividends",
+      "page": 3
+    },
+    "12100": {
+      "label": "Investment income",
+      "page": 3
+    },
+    "12900": {
+      "label": "RRSP income",
+      "page": 3
+    },
+    "12905": {
+      "label": "Taxable FHSA income",
+      "page": 3
+    },
+    "12906": {
+      "label": "Other taxable FHSA income",
+      "page": 3
+    },
+    "13000": {
+      "label": "Other income",
+      "page": 3
+    },
+    "13010": {
+      "label": "Taxable scholarships and awards",
+      "page": 3
+    },
+    "13899": {
+      "label": "Gross commissions",
+      "page": 3
+    },
+    "13900": {
+      "label": "Net commissions",
+      "page": 3
+    },
+    "14600": {
+      "label": "Net federal supplements",
+      "page": 3
+    },
+    "20600": {
+      "label": "Pension adjustment",
+      "page": 4
+    },
+    "20700": {
+      "label": "Pension plan deduction",
+      "page": 4
+    },
+    "20805": {
+      "label": "FHSA deduction",
+      "page": 4
+    },
+    "21200": {
+      "label": "Union or professional dues",
+      "page": 4
+    },
+    "22215": {
+      "label": "Enhanced CPP or QPP deduction",
+      "page": 4
+    },
+    "23200": {
+      "label": "Other deductions",
+      "page": 4
+    },
+    "24400": {
+      "label": "Forces and police deduction",
+      "page": 5
+    },
+    "25000": {
+      "label": "Other payment deductions",
+      "page": 5
+    },
+    "25600": {
+      "label": "Additional deductions",
+      "page": 5
+    },
+    "30800": {
+      "label": "Base CPP or QPP through work",
+      "page": 6
+    },
+    "31200": {
+      "label": "Employee EI premiums",
+      "page": 6
+    },
+    "31400": {
+      "label": "Pension income amount",
+      "page": 6
+    },
+    "34900": {
+      "label": "Gifts and donations",
+      "page": 6
+    },
+    "40425": {
+      "label": "Federal dividend tax credit",
+      "page": 7
+    },
+    "40500": {
+      "label": "Federal foreign tax credit",
+      "page": 7
+    },
+    "43700": {
+      "label": "Income tax deducted",
+      "page": 8
+    }
+  },
+  "forms": [
+    {
+      "id": "t4",
+      "name": "T4",
+      "title": "Employment",
+      "summary": "Use the slip your employer issued for wages, deductions and benefits.",
+      "tip": "A benefit can appear twice on the slip. For example, box 40 is already part of box 14. Commissions in box 42 also sit within box 14 but have a separate disclosure line.",
+      "first": "22",
+      "boxes": [
+        {
+          "box": "14",
+          "title": "Employment income",
+          "kind": "Total",
+          "lines": [
+            "10100"
+          ],
+          "step": "For regular employment, add box 14 across your T4 slips. Keep amounts already included in that total, such as commissions, from being counted twice.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "16",
+          "title": "CPP contributions",
+          "kind": "Schedule",
+          "lines": [
+            "30800",
+            "22215"
+          ],
+          "step": "Complete Schedule 8 or RC381 as applicable using boxes 16 and 17. The base credit and enhanced deduction are calculated separately. Do not copy the full box to both lines.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "17",
+          "title": "QPP contributions",
+          "kind": "Schedule",
+          "lines": [
+            "30800",
+            "22215"
+          ],
+          "step": "Complete Schedule 8 or RC381 as applicable using boxes 16 and 17. The base credit and enhanced deduction are calculated separately. Do not copy the full box to both lines.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "16A",
+          "title": "Second CPP contribution",
+          "kind": "Schedule",
+          "lines": [
+            "22215"
+          ],
+          "step": "Use the second-tier amounts in boxes 16A and 17A on Schedule 8 or RC381, as applicable. They are part of the enhanced contribution calculation.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "17A",
+          "title": "Second QPP contribution",
+          "kind": "Schedule",
+          "lines": [
+            "22215"
+          ],
+          "step": "Use the second-tier amounts in boxes 16A and 17A on Schedule 8 or RC381, as applicable. They are part of the enhanced contribution calculation.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "18",
+          "title": "EI premiums",
+          "kind": "Check",
+          "lines": [
+            "31200"
+          ],
+          "step": "Use the employee premiums from box 18. Box 24 measures insured earnings instead. Check the premium limit and any overpayment before claiming.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "20",
+          "title": "Pension contributions",
+          "kind": "Check",
+          "lines": [
+            "20700"
+          ],
+          "step": "Use the deductible registered pension plan contributions. Check past-service rules if those contributions are included. Box 52 serves a different purpose.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4",
+            "43700"
+          ]
+        },
+        {
+          "box": "24",
+          "title": "EI insurable earnings",
+          "kind": "Reference",
+          "lines": [],
+          "step": "This is the earnings base for the EI premium in box 18. It is not a second wage amount to add to your income.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "26",
+          "title": "Pensionable earnings",
+          "kind": "Reference",
+          "lines": [],
+          "step": "Your employer used these earnings to determine CPP or QPP contributions. Look to boxes 16, 16A, 17 and 17A for the deductions.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "44",
+          "title": "Union dues",
+          "kind": "Check",
+          "lines": [
+            "21200"
+          ],
+          "step": "Look for eligible dues here and on separate receipts. Count each payment only once.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "45",
+          "title": "Dental coverage code",
+          "kind": "Reference",
+          "lines": [],
+          "step": "The code describes access to dental coverage at the end of the year. It is not an expense or a dollar amount for your return.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "46",
+          "title": "Charitable donations",
+          "kind": "Schedule",
+          "lines": [
+            "34900"
+          ],
+          "step": "Start on Schedule 9, line 1. The credit calculation flows to line 34900. Avoid claiming the same gift a second time from a receipt.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "52",
+          "title": "Pension adjustment",
+          "kind": "Report",
+          "lines": [
+            "20600"
+          ],
+          "step": "Report the adjustment separately. It helps determine future registered savings room. It does not increase your income or your pension deduction.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "30",
+          "title": "Board and lodging",
+          "kind": "Included",
+          "lines": [],
+          "step": "This benefit is already in T4 box 14. Leave it out of any separate income total.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "32",
+          "title": "Prescribed zone travel",
+          "kind": "Included",
+          "lines": [],
+          "step": "This benefit is already in T4 box 14. Leave it out of any separate income total.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "34",
+          "title": "Personal car use",
+          "kind": "Included",
+          "lines": [],
+          "step": "This benefit is already in T4 box 14. Leave it out of any separate income total.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "36",
+          "title": "Low-interest loans",
+          "kind": "Included",
+          "lines": [],
+          "step": "This benefit is already in T4 box 14. Leave it out of any separate income total.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "38",
+          "title": "Security option benefit",
+          "kind": "Included",
+          "lines": [],
+          "step": "This benefit is already in T4 box 14. Leave it out of any separate income total.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "40",
+          "title": "Other taxable benefits",
+          "kind": "Included",
+          "lines": [],
+          "step": "This benefit is already in T4 box 14. Leave it out of any separate income total.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "42",
+          "title": "Commissions",
+          "kind": "Report",
+          "lines": [
+            "10120"
+          ],
+          "step": "Show the commission portion separately on line 10120. It is already included in box 14, so it must not increase your employment income a second time.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "43",
+          "title": "Forces and police deduction",
+          "kind": "Report",
+          "lines": [
+            "24400"
+          ],
+          "step": "The related pay is already in box 14. Use the separate Canadian Armed Forces or police deduction line for this amount.",
+          "sources": [
+            "t4"
+          ]
+        },
+        {
+          "box": "66",
+          "title": "Eligible retiring allowance",
+          "kind": "Check",
+          "lines": [
+            "13000"
+          ],
+          "step": "Use the other income instructions for your retiring allowance. If an amount was transferred, check the related deduction rules separately.",
+          "sources": [
+            "t4",
+            "guide"
+          ]
+        },
+        {
+          "box": "67",
+          "title": "Other retiring allowance",
+          "kind": "Check",
+          "lines": [
+            "13000"
+          ],
+          "step": "Use the other income instructions for your retiring allowance. If an amount was transferred, check the related deduction rules separately.",
+          "sources": [
+            "t4",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4fhsa",
+      "name": "T4FHSA",
+      "title": "First home savings",
+      "summary": "Separate contributions, transfers, qualifying withdrawals and taxable amounts on a first home savings account statement.",
+      "tip": "Opening your first FHSA in 2025 generally requires Schedule 15 even with no transactions. Review box 68930 on the schedule. A contribution and a transfer from an RRSP follow different paths.",
+      "first": "30",
+      "boxes": [
+        {
+          "box": "18",
+          "title": "FHSA contributions",
+          "kind": "Schedule",
+          "lines": [
+            "20805"
+          ],
+          "step": "Enter the full contribution total on Schedule 15, line 1. Identify contributions after a first qualifying withdrawal separately on line 2. Only the deduction claimed on line 57 goes to line 20805.",
+          "sources": [
+            "t4fhsa"
+          ]
+        },
+        {
+          "box": "20",
+          "title": "Qualifying withdrawal",
+          "kind": "Schedule",
+          "lines": [],
+          "step": "Record qualifying withdrawals on Schedule 15, line 59. Keep this amount out of taxable FHSA withdrawals on line 12905.",
+          "sources": [
+            "t4fhsa",
+            "12905"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Taxable withdrawal",
+          "kind": "Total",
+          "lines": [
+            "12905"
+          ],
+          "step": "Add taxable withdrawals across T4FHSA slips. A qualifying home purchase withdrawal in box 20 follows a separate path.",
+          "sources": [
+            "t4fhsa",
+            "12905"
+          ]
+        },
+        {
+          "box": "24",
+          "title": "Beneficiary distribution",
+          "kind": "Report",
+          "lines": [
+            "12906"
+          ],
+          "step": "Use the other FHSA income line for the taxable amount distributed to you as a beneficiary.",
+          "sources": [
+            "t4fhsa",
+            "12906"
+          ]
+        },
+        {
+          "box": "26",
+          "title": "Account ceased",
+          "kind": "Check",
+          "lines": [
+            "12905",
+            "12906"
+          ],
+          "step": "For your own account, use line 12905. If the amount is a beneficiary entitlement when a deceased holder’s account ceased, use line 12906 instead.",
+          "sources": [
+            "t4fhsa",
+            "12905",
+            "12906"
+          ]
+        },
+        {
+          "box": "28",
+          "title": "Loan security",
+          "kind": "Check",
+          "lines": [
+            "12906",
+            "23200"
+          ],
+          "step": "Property pledged as loan security can enter other FHSA income on line 12906. A release shown in brackets may instead allow a deduction at line 23200.",
+          "sources": [
+            "t4fhsa",
+            "12906"
+          ]
+        },
+        {
+          "box": "30",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4fhsa",
+            "43700"
+          ]
+        },
+        {
+          "box": "32",
+          "title": "RRSP transfer",
+          "kind": "Schedule",
+          "lines": [],
+          "step": "Combine boxes 32 and 34 on Schedule 15, line 18. Keep these RRSP transfers separate from contributions reported on line 1.",
+          "sources": [
+            "t4fhsa"
+          ]
+        },
+        {
+          "box": "34",
+          "title": "RRSP transfer",
+          "kind": "Schedule",
+          "lines": [],
+          "step": "Combine boxes 32 and 34 on Schedule 15, line 18. Keep these RRSP transfers separate from contributions reported on line 1.",
+          "sources": [
+            "t4fhsa"
+          ]
+        },
+        {
+          "box": "36",
+          "title": "Designated transfer",
+          "kind": "Schedule",
+          "lines": [],
+          "step": "Record the designated amount moved from the FHSA to an RRSP or RRIF on Schedule 15, line 21.",
+          "sources": [
+            "t4fhsa"
+          ]
+        },
+        {
+          "box": "38",
+          "title": "Designated withdrawal",
+          "kind": "Schedule",
+          "lines": [],
+          "step": "Use Schedule 15, line 6 for designated withdrawals. A qualifying withdrawal belongs on a different line.",
+          "sources": [
+            "t4fhsa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "name": "T5",
+      "title": "Investment income",
+      "summary": "Find interest, dividends and foreign income paid on investments outside registered plans.",
+      "tip": "Canadian dividends can appear as cash, taxable income and a credit. The taxable amount goes into income. The credit is calculated separately.",
+      "first": "13",
+      "boxes": [
+        {
+          "box": "10",
+          "title": "Other dividends paid",
+          "kind": "Reference",
+          "lines": [],
+          "step": "Use the taxable figure in box 11 when reporting dividend income. Do not also add this cash figure.",
+          "sources": [
+            "t5",
+            "12000"
+          ]
+        },
+        {
+          "box": "11",
+          "title": "Other taxable dividends",
+          "kind": "Total",
+          "lines": [
+            "12000",
+            "12010"
+          ],
+          "step": "Include this taxable amount in the total on line 12000. Show the other-than-eligible portion on line 12010 as well, without counting it twice.",
+          "sources": [
+            "t5",
+            "12000"
+          ]
+        },
+        {
+          "box": "12",
+          "title": "Other dividend credit",
+          "kind": "Worksheet",
+          "lines": [
+            "40425"
+          ],
+          "step": "Use the Federal Worksheet to combine eligible credit amounts. Keep the dividend credit separate from the taxable dividend.",
+          "sources": [
+            "t5"
+          ]
+        },
+        {
+          "box": "13",
+          "title": "Canadian interest",
+          "kind": "Worksheet",
+          "lines": [
+            "12100"
+          ],
+          "step": "Use the interest section of the Federal Worksheet. Combine this amount with other reportable interest allocated to you.",
+          "sources": [
+            "t5"
+          ]
+        },
+        {
+          "box": "14",
+          "title": "Other Canadian income",
+          "kind": "Worksheet",
+          "lines": [
+            "12100"
+          ],
+          "step": "Review the investment income instructions for this Canadian-source amount. Keep it separate from the dividend figures.",
+          "sources": [
+            "t5"
+          ]
+        },
+        {
+          "box": "15",
+          "title": "Foreign income",
+          "kind": "Worksheet",
+          "lines": [
+            "12100"
+          ],
+          "step": "Check the currency before using the Federal Worksheet. Keep foreign income and the foreign tax withheld in box 16 separate.",
+          "sources": [
+            "t5"
+          ]
+        },
+        {
+          "box": "16",
+          "title": "Foreign tax paid",
+          "kind": "Check",
+          "lines": [
+            "40500"
+          ],
+          "step": "Use this figure in the foreign tax credit calculation. The credit may differ from the tax shown on your slip.",
+          "sources": [
+            "t5"
+          ]
+        },
+        {
+          "box": "19",
+          "title": "Accrued annuity income",
+          "kind": "Check",
+          "lines": [
+            "11500",
+            "12100"
+          ],
+          "step": "Use line 11500 if you were 65 or older at the end of 2025 or received the annuity due to the death of a spouse or partner. Otherwise see line 12100.",
+          "sources": [
+            "t5",
+            "guide"
+          ]
+        },
+        {
+          "box": "24",
+          "title": "Eligible dividends paid",
+          "kind": "Reference",
+          "lines": [],
+          "step": "Use the taxable figure in box 25 when reporting dividend income. Do not also add this cash figure.",
+          "sources": [
+            "t5",
+            "12000"
+          ]
+        },
+        {
+          "box": "25",
+          "title": "Eligible taxable dividends",
+          "kind": "Total",
+          "lines": [
+            "12000"
+          ],
+          "step": "Include this taxable amount on line 12000. Keep eligible dividends out of line 12010.",
+          "sources": [
+            "t5",
+            "12000"
+          ]
+        },
+        {
+          "box": "26",
+          "title": "Eligible dividend credit",
+          "kind": "Worksheet",
+          "lines": [
+            "40425"
+          ],
+          "step": "Use the Federal Worksheet to combine eligible credit amounts. Keep the dividend credit separate from the taxable dividend.",
+          "sources": [
+            "t5"
+          ]
+        },
+        {
+          "box": "30",
+          "title": "Linked note interest",
+          "kind": "Worksheet",
+          "lines": [
+            "12100"
+          ],
+          "step": "Report the interest component of a linked note transfer or assignment with investment income.",
+          "sources": [
+            "t5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4a",
+      "name": "T4A",
+      "title": "Pensions and other income",
+      "summary": "Look for a three-digit code on this multipurpose slip. It can identify pension income, self-employment or an education payment.",
+      "tip": "Box 042 is an RESP educational assistance payment. Box 040 is a different type of payment with its own form. Compare the codes even if the same institution issued both.",
+      "first": "016",
+      "boxes": [
+        {
+          "box": "015",
+          "title": "Dental coverage code",
+          "kind": "Reference",
+          "lines": [],
+          "step": "This code describes access to a dental plan. Do not enter the code as a tax return amount.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "016",
+          "title": "Pension income",
+          "kind": "Report",
+          "lines": [
+            "11500"
+          ],
+          "step": "Use the pension income line for regular pension payments. An amount also shown in box 128 is already included.",
+          "sources": [
+            "t4a",
+            "guide"
+          ]
+        },
+        {
+          "box": "018",
+          "title": "Lump sum",
+          "kind": "Check",
+          "lines": [
+            "13000"
+          ],
+          "step": "Review the lump-sum payment instructions. Box 018 can already contain more detailed amounts elsewhere on the slip.",
+          "sources": [
+            "t4a",
+            "guide"
+          ]
+        },
+        {
+          "box": "020",
+          "title": "Self-employed commissions",
+          "kind": "Check",
+          "lines": [
+            "13899",
+            "13900"
+          ],
+          "step": "Report gross commission income separately from net commission income. Expenses can change the net amount.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "022",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4a",
+            "43700"
+          ]
+        },
+        {
+          "box": "024",
+          "title": "Annuities",
+          "kind": "Check",
+          "lines": [
+            "11500",
+            "13000"
+          ],
+          "step": "Use line 11500 if you were at least 65 at year-end or received this amount because your spouse or partner died. Otherwise see line 13000.",
+          "sources": [
+            "t4a",
+            "guide"
+          ]
+        },
+        {
+          "box": "032",
+          "title": "Past-service pension",
+          "kind": "Check",
+          "lines": [
+            "20700"
+          ],
+          "step": "Only the deductible amount of past-service contributions goes on this line. Check the rules for earlier service and the breakdown in boxes 126 and 162.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "034",
+          "title": "Pension adjustment",
+          "kind": "Report",
+          "lines": [
+            "20600"
+          ],
+          "step": "This affects future savings room. It is neither taxable income nor a pension deduction.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "040",
+          "title": "RESP accumulated income",
+          "kind": "Check",
+          "lines": [
+            "13000"
+          ],
+          "step": "Report accumulated income and complete Form T1172. A payment included from box 122 must not be counted again.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "042",
+          "title": "RESP education payment",
+          "kind": "Report",
+          "lines": [
+            "13000"
+          ],
+          "step": "Use other income for this educational assistance payment. Do not confuse it with a withdrawal of original contributions.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "046",
+          "title": "Charitable donations",
+          "kind": "Schedule",
+          "lines": [
+            "34900"
+          ],
+          "step": "Start on Schedule 9, line 1. The credit calculation flows to line 34900. Avoid claiming the same gift a second time from a receipt.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "104",
+          "title": "Research grants",
+          "kind": "Check",
+          "lines": [
+            "10400"
+          ],
+          "step": "Deduct allowable research expenses before reporting the amount under other employment income.",
+          "sources": [
+            "t4a"
+          ]
+        },
+        {
+          "box": "105",
+          "title": "Scholarships and bursaries",
+          "kind": "Check",
+          "lines": [
+            "13010"
+          ],
+          "step": "Apply the scholarship exemption rules first. The taxable portion may be less than the figure on the slip.",
+          "sources": [
+            "t4a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4e",
+      "name": "T4E",
+      "title": "Employment Insurance",
+      "summary": "Distinguish benefits received from repayments, tax withheld and informational breakdowns on an EI statement.",
+      "tip": "Box 14 already contains several benefit types. Check box 18 for exempt benefits before using line 11900. Some amounts also appear on a separate disclosure line.",
+      "first": "14",
+      "boxes": [
+        {
+          "box": "14",
+          "title": "Benefits paid",
+          "kind": "Check",
+          "lines": [
+            "11900"
+          ],
+          "step": "Subtract any exempt benefits in box 18 from the total in box 14. Report the difference. Avoid adding the detailed benefit boxes a second time.",
+          "sources": [
+            "t4e",
+            "11900"
+          ]
+        },
+        {
+          "box": "15",
+          "title": "Regular benefits",
+          "kind": "Included",
+          "lines": [],
+          "step": "Regular and other benefits are included in box 14. Do not add them to the benefit total twice.",
+          "sources": [
+            "t4e"
+          ]
+        },
+        {
+          "box": "17",
+          "title": "Employment supports",
+          "kind": "Included",
+          "lines": [],
+          "step": "Employment benefits and support payments in this box are included in box 14.",
+          "sources": [
+            "t4e"
+          ]
+        },
+        {
+          "box": "18",
+          "title": "Exempt benefits",
+          "kind": "Check",
+          "lines": [
+            "11900"
+          ],
+          "step": "Subtract these benefits from box 14 before reporting the difference. Review Form T90 if these exemptions apply to you.",
+          "sources": [
+            "t4e",
+            "11900"
+          ]
+        },
+        {
+          "box": "21",
+          "title": "Tuition assistance",
+          "kind": "Check",
+          "lines": [
+            "25600"
+          ],
+          "step": "Use the additional deductions line for this non-taxable tuition assistance. It does not qualify for a tuition credit.",
+          "sources": [
+            "t4e",
+            "11900"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4e",
+            "43700"
+          ]
+        },
+        {
+          "box": "23",
+          "title": "Quebec tax deducted",
+          "kind": "Check",
+          "lines": [
+            "43700"
+          ],
+          "step": "Use your December 31 residence. If you lived in Quebec, report the provincial tax on your Quebec return. Otherwise include it on federal line 43700.",
+          "sources": [
+            "t4e",
+            "43700"
+          ]
+        },
+        {
+          "box": "30",
+          "title": "Total repayment",
+          "kind": "Report",
+          "lines": [
+            "23200"
+          ],
+          "step": "Use the total repaid. It already combines recovery and tax reversal amounts in boxes 26 and 27. Check the repayment chart on the slip.",
+          "sources": [
+            "t4e",
+            "11900"
+          ]
+        },
+        {
+          "box": "36",
+          "title": "Parental plan benefits",
+          "kind": "Report",
+          "lines": [
+            "11905"
+          ],
+          "step": "Combine boxes 36 and 37 for the separate disclosure on line 11905. Keep this amount from increasing total income again, since it is included in your EI benefits.",
+          "sources": [
+            "t4e",
+            "11905"
+          ]
+        },
+        {
+          "box": "37",
+          "title": "Maternity and parental EI",
+          "kind": "Report",
+          "lines": [
+            "11905"
+          ],
+          "step": "Combine boxes 36 and 37 for the separate disclosure on line 11905. Keep this amount from increasing total income again, since it is included in your EI benefits.",
+          "sources": [
+            "t4e",
+            "11905"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "name": "T3",
+      "title": "Trust income",
+      "summary": "Identify income and credits distributed by a trust, including investments held through funds.",
+      "tip": "Separate a distribution into its tax components. Dividend cash amounts, taxable amounts and credits each occupy a different box.",
+      "first": "32",
+      "boxes": [
+        {
+          "box": "23",
+          "title": "Other dividends paid",
+          "kind": "Reference",
+          "lines": [],
+          "step": "Use the taxable figure in box 32 when reporting dividend income. Do not also add this cash figure.",
+          "sources": [
+            "t3",
+            "12000"
+          ]
+        },
+        {
+          "box": "32",
+          "title": "Other taxable dividends",
+          "kind": "Total",
+          "lines": [
+            "12000",
+            "12010"
+          ],
+          "step": "Include this taxable amount in the total on line 12000. Show the other-than-eligible portion on line 12010 as well, without counting it twice.",
+          "sources": [
+            "t3",
+            "12000"
+          ]
+        },
+        {
+          "box": "39",
+          "title": "Other dividend credit",
+          "kind": "Worksheet",
+          "lines": [
+            "40425"
+          ],
+          "step": "Use the Federal Worksheet to combine eligible credit amounts. Keep the dividend credit separate from the taxable dividend.",
+          "sources": [
+            "t3"
+          ]
+        },
+        {
+          "box": "49",
+          "title": "Eligible dividends paid",
+          "kind": "Reference",
+          "lines": [],
+          "step": "Use the taxable figure in box 50 when reporting dividend income. Do not also add this cash figure.",
+          "sources": [
+            "t3",
+            "12000"
+          ]
+        },
+        {
+          "box": "50",
+          "title": "Eligible taxable dividends",
+          "kind": "Total",
+          "lines": [
+            "12000"
+          ],
+          "step": "Include this taxable amount on line 12000. Keep eligible dividends out of line 12010.",
+          "sources": [
+            "t3",
+            "12000"
+          ]
+        },
+        {
+          "box": "51",
+          "title": "Eligible dividend credit",
+          "kind": "Worksheet",
+          "lines": [
+            "40425"
+          ],
+          "step": "Use the Federal Worksheet to combine eligible credit amounts. Keep the dividend credit separate from the taxable dividend.",
+          "sources": [
+            "t3"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Pension lump sum",
+          "kind": "Check",
+          "lines": [
+            "13000"
+          ],
+          "step": "Look under other income for this lump sum. A transfer to a retirement plan can have separate rules.",
+          "sources": [
+            "t3",
+            "guide"
+          ]
+        },
+        {
+          "box": "25",
+          "title": "Foreign non-business income",
+          "kind": "Check",
+          "lines": [
+            "12100"
+          ],
+          "step": "Include this in investment income and on Form T2209, line 43300. Check the reporting currency before converting anything.",
+          "sources": [
+            "t3"
+          ]
+        },
+        {
+          "box": "26",
+          "title": "Other trust income",
+          "kind": "Check",
+          "lines": [
+            "13000"
+          ],
+          "step": "Begin with box 26 less box 31. Review any special items included in the total, such as eligible death benefits.",
+          "sources": [
+            "t3",
+            "guide"
+          ]
+        },
+        {
+          "box": "31",
+          "title": "Qualifying pension",
+          "kind": "Check",
+          "lines": [
+            "11500",
+            "31400"
+          ],
+          "step": "Report this part as pension income and include it in the pension income amount calculation. Remove it from box 26 when calculating other income.",
+          "sources": [
+            "t3",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4ap",
+      "name": "T4A(P)",
+      "title": "Canada Pension Plan",
+      "summary": "Identify individual CPP benefit components and the combined taxable figure.",
+      "tip": "The taxable total in box 20 includes regular, disability and other benefits. A disability component also needs to be shown separately. Special rules apply to death benefits.",
+      "first": "20",
+      "boxes": [
+        {
+          "box": "14",
+          "title": "Retirement benefit",
+          "kind": "Included",
+          "lines": [],
+          "step": "This component is part of the total in box 20. Check the specific benefit instructions before reporting that total.",
+          "sources": [
+            "t4ap"
+          ]
+        },
+        {
+          "box": "15",
+          "title": "Survivor benefit",
+          "kind": "Included",
+          "lines": [],
+          "step": "This component is part of the total in box 20. Check the specific benefit instructions before reporting that total.",
+          "sources": [
+            "t4ap"
+          ]
+        },
+        {
+          "box": "17",
+          "title": "Child benefit",
+          "kind": "Included",
+          "lines": [],
+          "step": "This component is part of the total in box 20. Check the specific benefit instructions before reporting that total.",
+          "sources": [
+            "t4ap"
+          ]
+        },
+        {
+          "box": "19",
+          "title": "Post-retirement benefit",
+          "kind": "Included",
+          "lines": [],
+          "step": "This component is part of the total in box 20. Check the specific benefit instructions before reporting that total.",
+          "sources": [
+            "t4ap"
+          ]
+        },
+        {
+          "box": "16",
+          "title": "Disability benefit",
+          "kind": "Report",
+          "lines": [
+            "11410"
+          ],
+          "step": "Show this amount separately on line 11410. It is already included in box 20 and should enter total income only once.",
+          "sources": [
+            "t4ap"
+          ]
+        },
+        {
+          "box": "20",
+          "title": "Taxable CPP benefits",
+          "kind": "Check",
+          "lines": [
+            "11400"
+          ],
+          "step": "Start with box 20 rather than adding the benefit breakdown. If the slip includes a death benefit, check who reports it before using this total.",
+          "sources": [
+            "t4ap",
+            "guide"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4ap",
+            "43700"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4aoas",
+      "name": "T4A(OAS)",
+      "title": "Old Age Security",
+      "summary": "Separate taxable Old Age Security pension income from supplements and recovered amounts.",
+      "tip": "Box 19 is a gross figure. The taxable amount and the supplement are reported separately using boxes 18 and 21.",
+      "first": "18",
+      "boxes": [
+        {
+          "box": "18",
+          "title": "Taxable OAS pension",
+          "kind": "Report",
+          "lines": [
+            "11300"
+          ],
+          "step": "Use the taxable pension figure here. The gross pension in box 19 is a different figure.",
+          "sources": [
+            "t4aoas",
+            "guide"
+          ]
+        },
+        {
+          "box": "19",
+          "title": "Gross pension",
+          "kind": "Reference",
+          "lines": [],
+          "step": "This records the gross payment. Look to box 18 for the taxable pension instead of adding both amounts.",
+          "sources": [
+            "t4aoas"
+          ]
+        },
+        {
+          "box": "20",
+          "title": "Overpayment recovered",
+          "kind": "Report",
+          "lines": [
+            "23200"
+          ],
+          "step": "This recovery relates to a prior overpayment. See the other deductions line.",
+          "sources": [
+            "t4aoas"
+          ]
+        },
+        {
+          "box": "21",
+          "title": "Net supplements",
+          "kind": "Check",
+          "lines": [
+            "14600",
+            "25000"
+          ],
+          "step": "Use zero on line 14600 if the amount is negative. A deduction on line 25000 may also apply. Check eligibility separately.",
+          "sources": [
+            "t4aoas"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4aoas",
+            "43700"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4rsp",
+      "name": "T4RSP",
+      "title": "RRSP income",
+      "summary": "Match RRSP payments to income, deduction or plan reporting instructions.",
+      "tip": "Regular RRSP withdrawals and designated withdrawals for an eligible home purchase or education use different forms. Check for spousal plan attribution before reporting income.",
+      "first": "22",
+      "boxes": [
+        {
+          "box": "16",
+          "title": "Annuity payments",
+          "kind": "Report",
+          "lines": [
+            "12900"
+          ],
+          "step": "Use the RRSP income line for annuity payments from the plan.",
+          "sources": [
+            "t4rsp",
+            "guide"
+          ]
+        },
+        {
+          "box": "20",
+          "title": "Unused contributions",
+          "kind": "Check",
+          "lines": [
+            "12900",
+            "23200"
+          ],
+          "step": "Report the refund as RRSP income. An offsetting deduction may apply. Check Form T3012A and spousal plan attribution rules.",
+          "sources": [
+            "t4rsp",
+            "guide"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Withdrawal payments",
+          "kind": "Check",
+          "lines": [
+            "12900"
+          ],
+          "step": "Review the RRSP income instructions for withdrawals or commutations. Check Form T2205 for a spousal plan and Form T746 for undeducted contributions.",
+          "sources": [
+            "t4rsp",
+            "guide"
+          ]
+        },
+        {
+          "box": "25",
+          "title": "Lifelong Learning Plan",
+          "kind": "Schedule",
+          "lines": [],
+          "step": "Report an LLP withdrawal on Schedule 7, line 21. Keep qualifying plan withdrawals out of regular RRSP income.",
+          "sources": [
+            "t4rsp"
+          ]
+        },
+        {
+          "box": "26",
+          "title": "Plan deregistration",
+          "kind": "Check",
+          "lines": [
+            "12900"
+          ],
+          "step": "Use the value deemed received upon deregistration. For a spousal plan, check who reports it using Form T2205.",
+          "sources": [
+            "t4rsp",
+            "guide"
+          ]
+        },
+        {
+          "box": "27",
+          "title": "Home Buyers’ Plan",
+          "kind": "Schedule",
+          "lines": [],
+          "step": "Report an HBP withdrawal on Schedule 7, line 19. Keep qualifying plan withdrawals out of regular RRSP income.",
+          "sources": [
+            "t4rsp"
+          ]
+        },
+        {
+          "box": "30",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4rsp",
+            "43700"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4rif",
+      "name": "T4RIF",
+      "title": "RRIF income",
+      "summary": "Locate payments and withholding from a registered retirement income fund.",
+      "tip": "Check your age at the end of 2025 and whether the payment followed the death of a spouse or common-law partner. Review Form T2205 for spousal RRIF rules.",
+      "first": "16",
+      "boxes": [
+        {
+          "box": "16",
+          "title": "Taxable payments",
+          "kind": "Check",
+          "lines": [
+            "11500",
+            "13000"
+          ],
+          "step": "Use line 11500 if you were 65 or older at the end of 2025 or the amount arose on the death of your spouse or common-law partner. Otherwise see line 13000.",
+          "sources": [
+            "t4rif",
+            "guide"
+          ]
+        },
+        {
+          "box": "22",
+          "title": "Other RRIF amounts",
+          "kind": "Check",
+          "lines": [
+            "11500",
+            "13000",
+            "23200"
+          ],
+          "step": "For a deduction in brackets see line 23200. For income use line 11500 if you were at least 65 at year-end or received it on the death of a spouse or partner. Otherwise see line 13000. Check RDSP rollover exceptions.",
+          "sources": [
+            "t4rif",
+            "guide"
+          ]
+        },
+        {
+          "box": "24",
+          "title": "Excess amount",
+          "kind": "Included",
+          "lines": [],
+          "step": "This portion over the minimum is included in box 16. Do not add it again. Review spousal plan rules and the possible deduction for undeducted contributions.",
+          "sources": [
+            "t4rif"
+          ]
+        },
+        {
+          "box": "28",
+          "title": "Income tax deducted",
+          "kind": "Total",
+          "lines": [
+            "43700"
+          ],
+          "step": "Combine Canadian tax withheld across your slips. For pension splitting, use the Form T1032 result. Quebec residents keep Quebec provincial tax on their provincial return.",
+          "sources": [
+            "t4rif",
+            "43700"
+          ]
+        },
+        {
+          "box": "35",
+          "title": "Marriage breakdown",
+          "kind": "Reference",
+          "lines": [],
+          "step": "This identifies a direct transfer after a relationship breakdown. The transferred amount is excluded from income.",
+          "sources": [
+            "t4rif"
+          ]
+        }
+      ]
+    }
+  ]
+}

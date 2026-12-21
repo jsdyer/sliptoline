@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 190" role="img" aria-labelledby="title">
+<title id="title">A marked box on a sample T4 connects to an income tax return.</title>
+<defs>
+ <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 13V0H13" fill="none" stroke="#969ae7" opacity=".35"/></pattern>
+ <pattern id="dots" width="15" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="2.7" fill="#25244f"/></pattern>
+</defs>
+<path fill="url(#grid)" d="M4 7h396v174H4z"/>
+<g transform="translate(32 42) rotate(-9)">
+ <rect x="3" y="5" width="169" height="122" rx="3" fill="#171636"/>
+ <rect width="169" height="122" rx="3" fill="#e0dafa"/>
+ <rect x="0" y="8" width="14" height="112" fill="url(#dots)"/>
+ <path d="M15 0v122" stroke="#676395" stroke-dasharray="2 3"/>
+ <path d="M26 15h73m-73 6h42M26 44h81M26 49h60M26 63h73m-73 7h55M26 93h78m-78 7h63" stroke="#948ac4" stroke-width="2.5"/>
+ <text x="132" y="29" font-size="24" font-weight="bold" font-family="Arial,sans-serif" fill="#2f2b60">T4</text>
+ <path fill="none" stroke="#655c9d" d="M116 39h43v20h-43zm0 50h43v20h-43z"/>
+ <rect x="116" y="64" width="43" height="20" fill="#ff8458"/>
+ <text x="121" y="79" fill="#242354" font-weight="bold" font-size="14" font-family="monospace">22</text>
+</g>
+<g transform="translate(227 20) rotate(7)">
+ <path d="M4 5h133l23 24v124H4z" fill="#171636"/>
+ <path d="M0 0h133l23 24v124H0z" fill="#fff9e9"/>
+ <path d="M133 0v24h23" fill="#e7cd95"/>
+ <text x="12" y="28" font-size="22" font-family="Arial,sans-serif" font-weight="bold" fill="#262552">T1</text>
+ <path d="M53 16h64m-64 6h41M12 50h68M12 70h62M12 91h75M12 110h54M12 129h62" stroke="#c9b887" stroke-width="2.8"/>
+ <g stroke="#8c845f" fill="none"><path d="M96 42h49v15H96zm0 20h49v15H96zm0 41h49v15H96zm0 19h49v15H96z"/></g>
+ <path d="M94 80h53v20H94z" fill="#fce380"/>
+ <text x="99" y="95" font-size="14" font-weight="bold" font-family="monospace" fill="#28214f">43700</text>
+</g>
+<path d="M201 88c40-2 15 33 79 29l15-1m-11-9 11 9-11 9" fill="none" stroke="#f36744" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M111 35l-1-5a8 8 0 0 0-16 3l4 24a6 6 0 0 0 12-2l-3-17" transform="translate(-5 -4)" fill="none" stroke="#f9cb6b" stroke-width="3" stroke-linecap="round"/>
+</svg>
